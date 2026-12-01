@@ -63,7 +63,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .top{position:sticky;top:0;z-index:50;background:rgba(31,24,19,.95);backdrop-filter:blur(8px);border-bottom:3px double rgba(217,162,78,.45)}
 .top__in{display:flex;align-items:center;gap:32px;height:72px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ohra)}
-.logo__mark{width:40px;height:37px}
+.logo__img{display:block;height:58px;width:auto}
 .logo__word{font:400 17px/.95 var(--display);color:var(--moloko);letter-spacing:.03em}
 .nav{display:flex;gap:26px;margin-left:auto}
 .nav a{text-decoration:none;font-size:17px;color:var(--muted);transition:color .2s}
@@ -315,3 +315,5 @@ section{padding:clamp(64px,8vw,110px) 0}
 .floor li{position:relative;padding-left:24px;color:#e2d4bc;font-size:18px;line-height:1.45}
 .floor li::before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;transform:rotate(45deg);background:var(--kinovar);box-shadow:0 0 0 2px var(--sazha),0 0 0 3px var(--ohra)}
 @media (max-width:760px){.floors{grid-template-columns:minmax(0,1fr)}.floor+.floor{border-left:0;border-top:1px solid rgba(217,162,78,.45)}.floor{padding:22px 20px}}
+
+.facts__logo{display:block;width:min(360px,78vw);height:auto;margin:0 auto clamp(36px,5vw,60px)}
