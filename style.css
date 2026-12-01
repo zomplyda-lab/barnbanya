@@ -331,3 +331,5 @@ section{padding:clamp(64px,8vw,110px) 0}
 .matches__list li.is-today .matches__where{color:#fff;background:var(--kinovar);padding:2px 8px;border-radius:2px}
 .matches__note{margin-top:10px!important;font-size:14px;color:#a8977c!important}
 .matches__note a{color:var(--ohra)}
+.hero__corp{margin-top:14px;max-width:50ch;font-size:16px;color:var(--ohra);border-left:2px solid var(--kinovar);padding-left:12px;animation:rise .9s cubic-bezier(.2,.7,.2,1) .2s both}
+.menu dd.dd--ask::after{content:none}.menu dd.dd--ask{font-weight:400;font-style:italic;font-size:.9em}
