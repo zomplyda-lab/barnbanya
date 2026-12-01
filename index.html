@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Ruslan+Display&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 <script src="photos.js?v=5"></script>
 <script type="application/ld+json">
 {
@@ -298,7 +298,7 @@
 <div class="band band--dark" aria-hidden="true"></div>
 
 <!-- HOCKEY -->
-<section class="hockey">
+<section class="hockey" id="hockey">
   <div class="wrap hockey__grid">
     <figure class="hockey__photo">
       <img src="hokkey.jpg" onerror="fb(this)" data-name="hokkey" alt="Большой телевизор с хоккейной трансляцией в зоне отдыха" loading="lazy">
@@ -306,7 +306,12 @@
     <div class="hockey__text">
       <h2>Хоккей в бане. Болеем за «Трактор»</h2>
       <p>«Трактор» выходит на лёд — ты на полок. На втором этаже, в зоне отдыха, большой чёткий телевизор: можно сначала как следует прогреться, а потом болеть с холодным пивом в хорошей компании. Или наоборот.</p>
-      <p>Расписание ближайших матчей публикуем в группе. Место для своей компании лучше забронировать заранее.</p>
+      <div class="matches" id="matches" hidden>
+        <p class="matches__title">Ближайшие матчи «Трактора»</p>
+        <ol class="matches__list" id="matches-list"></ol>
+        <p class="matches__note">Время начала и трансляции уточняйте у администратора. <a href="https://hctraktor.org/" target="_blank" rel="noopener">Весь календарь на сайте клуба</a></p>
+      </div>
+      <p>Место для своей компании на матч лучше забронировать заранее.</p>
       <a class="btn btn--wood" href="tel:+79525005888">Забронировать на матч</a>
     </div>
   </div>
@@ -396,6 +401,6 @@
   <button class="lb__nav lb__next" aria-label="Следующее фото">›</button>
 </div>
 
-<script src="main.js?v=5"></script>
+<script src="main.js?v=6"></script>
 </body>
 </html>

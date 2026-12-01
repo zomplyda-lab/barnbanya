@@ -317,3 +317,17 @@ section{padding:clamp(64px,8vw,110px) 0}
 @media (max-width:760px){.floors{grid-template-columns:minmax(0,1fr)}.floor+.floor{border-left:0;border-top:1px solid rgba(217,162,78,.45)}.floor{padding:22px 20px}}
 
 .facts__logo{display:block;width:min(360px,78vw);height:auto;margin:0 auto clamp(36px,5vw,60px)}
+
+/* ближайшие матчи «Трактора» */
+.matches{margin-top:26px;max-width:460px;border-top:1px solid rgba(217,162,78,.35);padding-top:16px}
+.matches__title{margin:0 0 6px!important;font:400 15px/1.3 var(--display);letter-spacing:.04em;color:var(--ohra)}
+.matches__list{list-style:none;margin:0;padding:0}
+.matches__list li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;align-items:baseline;gap:12px;padding:7px 0;border-bottom:1px dashed rgba(217,162,78,.22);color:#e2d4bc;font-size:17px}
+.matches__date{color:var(--ohra);font-variant-numeric:tabular-nums;white-space:nowrap}
+.matches__date small{font-size:13px;color:#a8977c;margin-left:5px}
+.matches__vs{min-width:0}
+.matches__where{font-size:13px;color:#a8977c;white-space:nowrap}
+.matches__list li.is-today .matches__date{color:var(--moloko)}
+.matches__list li.is-today .matches__where{color:#fff;background:var(--kinovar);padding:2px 8px;border-radius:2px}
+.matches__note{margin-top:10px!important;font-size:14px;color:#a8977c!important}
+.matches__note a{color:var(--ohra)}
