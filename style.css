@@ -316,7 +316,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .floor li::before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;transform:rotate(45deg);background:var(--kinovar);box-shadow:0 0 0 2px var(--sazha),0 0 0 3px var(--ohra)}
 @media (max-width:760px){.floors{grid-template-columns:minmax(0,1fr)}.floor+.floor{border-left:0;border-top:1px solid rgba(217,162,78,.45)}.floor{padding:22px 20px}}
 
-.facts__logo{display:block;width:min(360px,78vw);height:auto;margin:0 auto clamp(36px,5vw,60px)}
+.facts__logo{display:block;width:min(360px,78vw);height:auto;margin:0 auto clamp(36px,5vw,60px);border-radius:6px;box-shadow:0 10px 30px rgba(11,45,36,.25)}
 
 /* ближайшие матчи «Трактора» */
 .matches{margin-top:26px;max-width:460px;border-top:1px solid rgba(217,162,78,.35);padding-top:16px}
