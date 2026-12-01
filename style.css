@@ -42,8 +42,8 @@ section{padding:clamp(64px,8vw,110px) 0}
 
 /* вышитые ленты-рушники между разделами */
 .band{height:84px;background-repeat:repeat-x;background-position:center;background-size:auto 76px}
-.band--light{background-color:var(--len);background-image:url(uzor-svetlyj.svg)}
-.band--dark{background-color:var(--brevno);background-image:url(uzor-tyomnyj.svg)}
+.band--light{background-color:var(--len);background-image:url(ornament-svetlyj.svg)}
+.band--dark{background-color:var(--brevno);background-image:url(ornament-tyomnyj.svg)}
 
 /* фактура сруба: горизонтальные брёвна */
 .logs{background-color:var(--brevno);background-image:
@@ -85,7 +85,7 @@ section{padding:clamp(64px,8vw,110px) 0}
   radial-gradient(90% 90% at 80% 30%,rgba(217,162,78,.18),transparent 60%)}
 .hero__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:center;position:relative}
 .hero__place{color:var(--ohra-2);font-style:italic;font-size:19px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
-.hero__place::before{content:"";width:34px;height:12px;flex:none;background:url(uzor-tyomnyj.svg) left center/auto 12px repeat-x}
+.hero__place::before{content:"";width:34px;height:12px;flex:none;background:url(ornament-tyomnyj.svg) left center/auto 12px repeat-x}
 .hero__title{font:400 clamp(2.3rem,5.2vw,4.6rem)/1.02 var(--display);color:var(--moloko);max-width:11ch;text-shadow:0 2px 0 rgba(0,0,0,.35)}
 .hero__title::first-letter{color:var(--kinovar-2)}
 .hero__lead{margin-top:26px;font-size:clamp(18px,1.6vw,20px);color:#e2d4bc;max-width:50ch}
@@ -146,7 +146,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 
 /* «рушник» — карточки цен и меню */
 .kraft{background:#f5ecda;color:var(--ink);border-radius:2px;padding:110px clamp(24px,4vw,52px) 118px;position:relative;box-shadow:0 1px 0 var(--len-3),0 30px 60px -34px rgba(42,29,20,.55)}
-.kraft::before,.kraft::after{content:"";position:absolute;left:0;right:0;height:76px;background:url(uzor-svetlyj.svg) center/auto 68px repeat-x}
+.kraft::before,.kraft::after{content:"";position:absolute;left:0;right:0;height:76px;background:url(ornament-svetlyj.svg) center/auto 68px repeat-x}
 .kraft::before{top:14px}
 .kraft::after{bottom:14px;transform:scaleY(-1)}
 .kraft h2{text-align:center;color:var(--kinovar)}
@@ -220,11 +220,11 @@ section{padding:clamp(64px,8vw,110px) 0}
 .reviews__list{columns:3 300px;column-gap:22px}
 .rv{break-inside:avoid;margin:0 0 22px;padding:30px 28px 24px;background:#f7efdf;position:relative}
 .rv::after{content:"";position:absolute;inset:7px;border:2px dashed rgba(163,36,28,.45);pointer-events:none}
-.rv::before{content:"";display:block;width:132px;height:20px;margin-bottom:14px;background:url(uzor-svetlyj.svg) left center/auto 20px repeat-x}
+.rv::before{content:"";display:block;width:132px;height:20px;margin-bottom:14px;background:url(ornament-svetlyj.svg) left center/auto 20px repeat-x}
 .rv p{font-size:17px;line-height:1.6}
 .rv--big{background:var(--brevno);color:var(--len)}
 .rv--big::after{border-color:rgba(217,162,78,.5)}
-.rv--big::before{background-image:url(uzor-tyomnyj.svg)}
+.rv--big::before{background-image:url(ornament-tyomnyj.svg)}
 .rv--big p{font:italic 400 clamp(19px,1.8vw,22px)/1.5 var(--body)}
 .rv footer{margin-top:16px;font-weight:700;display:flex;justify-content:space-between;gap:12px}
 .rv footer span{font-weight:400;font-style:italic;opacity:.65}
@@ -245,7 +245,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 
 /* подвал */
 .foot{padding:0 0 48px;color:var(--muted);font-size:16px;background:var(--sazha)}
-.foot::before{content:"";display:block;height:84px;margin-bottom:40px;background:var(--brevno) url(uzor-tyomnyj.svg) center/auto 76px repeat-x}
+.foot::before{content:"";display:block;height:84px;margin-bottom:40px;background:var(--brevno) url(ornament-tyomnyj.svg) center/auto 76px repeat-x}
 .foot__in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .foot__brand{font:400 24px/1 var(--display);color:var(--ohra-2)}
 .foot__wish{font:400 19px/1 var(--display);color:var(--kinovar-2)}
@@ -304,3 +304,14 @@ section{padding:clamp(64px,8vw,110px) 0}
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+
+/* план этажей */
+.floors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0 0 40px;border:1px solid rgba(217,162,78,.45);box-shadow:0 0 0 6px var(--sazha),0 0 0 7px rgba(217,162,78,.25)}
+.floor{padding:28px 32px 30px}
+.floor+.floor{border-left:1px solid rgba(217,162,78,.45)}
+.floor__name{margin:0 0 16px;font:400 24px/1.2 var(--display);color:var(--ohra);letter-spacing:.02em;display:flex;align-items:center;gap:14px}
+.floor__name::after{content:"";flex:1;height:14px;background:url(ornament-tyomnyj.svg) left center/auto 14px repeat-x;opacity:.8}
+.floor ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.floor li{position:relative;padding-left:24px;color:#e2d4bc;font-size:18px;line-height:1.45}
+.floor li::before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;transform:rotate(45deg);background:var(--kinovar);box-shadow:0 0 0 2px var(--sazha),0 0 0 3px var(--ohra)}
+@media (max-width:760px){.floors{grid-template-columns:minmax(0,1fr)}.floor+.floor{border-left:0;border-top:1px solid rgba(217,162,78,.45)}.floor{padding:22px 20px}}
