@@ -334,3 +334,9 @@ section{padding:clamp(64px,8vw,110px) 0}
 .matches__note a{color:var(--ohra)}
 .hero__corp{margin-top:14px;max-width:50ch;font-size:16px;color:var(--ohra);border-left:2px solid var(--kinovar);padding-left:12px;animation:rise .9s cubic-bezier(.2,.7,.2,1) .2s both}
 .menu dd.dd--ask::after{content:none}.menu dd.dd--ask{font-weight:400;font-style:italic;font-size:.9em}
+
+/* меню: ровные строки без точек */
+.menu dt::after{content:none}
+.menu dl div{justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(42,29,20,.14)}
+.menu dl div:last-child{border-bottom:0}
+.menu dd{padding-left:16px}

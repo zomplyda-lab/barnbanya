@@ -46,9 +46,8 @@ section{padding:clamp(64px,8vw,110px) 0}
 .band--dark{background-color:var(--brevno);background-image:url(ornament-izumrud-tyomnyj.svg)}
 
 /* фактура сруба: горизонтальные брёвна */
-.logs{background-color:var(--brevno);background-image:
-  repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 62px,rgba(0,0,0,.28) 62px 64px,rgba(200,240,215,.035) 64px 66px,rgba(0,0,0,0) 66px 70px),
-  radial-gradient(120% 80% at 70% 10%,rgba(217,162,78,.13),transparent 60%)}
+.logs{background-color:var(--brevno);background-size:auto,auto,2400px 560px;background-image:
+  radial-gradient(120% 80% at 70% 10%,rgba(217,162,78,.13),transparent 60%),linear-gradient(rgba(5,22,17,.3),rgba(5,22,17,.3)),url(derevo-izumrud.jpg)}
 
 /* кнопки */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:4px;font:700 17px/1 var(--body);text-decoration:none;transition:background .2s,color .2s,border-color .2s,box-shadow .2s;border:2px solid transparent;cursor:pointer;letter-spacing:.01em}
@@ -81,8 +80,9 @@ section{padding:clamp(64px,8vw,110px) 0}
 /* первый экран — внутри сруба */
 .hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,96px);position:relative;overflow:hidden}
 .hero{background-color:var(--brevno);background-image:
-  repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 62px,rgba(0,0,0,.3) 62px 64px,rgba(200,240,215,.04) 64px 66px,rgba(0,0,0,0) 66px 70px),
-  radial-gradient(90% 90% at 80% 30%,rgba(217,162,78,.18),transparent 60%)}
+  radial-gradient(90% 90% at 80% 30%,rgba(217,162,78,.14),transparent 60%),
+  linear-gradient(90deg,rgba(4,18,14,.55),rgba(4,18,14,.2) 60%,rgba(4,18,14,.08)),
+  url(derevo-izumrud.jpg);background-size:auto,auto,2400px 560px;background-repeat:no-repeat,no-repeat,repeat}
 .hero__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:center;position:relative}
 .hero__place{color:var(--ohra-2);font-style:italic;font-size:19px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
 .hero__place::before{content:"";width:34px;height:12px;flex:none;background:url(ornament-izumrud-tyomnyj.svg) left center/auto 12px repeat-x}
@@ -124,7 +124,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .head p{opacity:.85;max-width:56ch}
 
 /* расписание: дощечки и рушнички */
-.schedule{background-color:var(--brevno);background-image:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 62px,rgba(0,0,0,.28) 62px 64px,rgba(200,240,215,.035) 64px 66px,rgba(0,0,0,0) 66px 70px)}
+.schedule{background:linear-gradient(rgba(5,22,17,.35),rgba(5,22,17,.35)),url(derevo-izumrud.jpg) 0 0/2400px 560px repeat}
 .schedule h2{color:var(--ohra-2)}
 .week{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
 .week__day{border-radius:3px;padding:20px 16px 18px;display:flex;flex-direction:column;gap:4px;min-height:180px;position:relative}
@@ -173,7 +173,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .services__note{margin-top:26px;padding:18px 22px;background:var(--len-2);border-left:4px solid var(--kinovar);font-style:italic;font-size:17px}
 
 /* горница: галерея */
-.inside{background:var(--sazha)}
+.inside{background:linear-gradient(rgba(5,22,17,.45),rgba(5,22,17,.45)),url(derevo-izumrud.jpg) 0 0/2400px 560px repeat}
 .inside h2{color:var(--ohra-2)}
 .head--light p{color:#dcdcc6}
 .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;grid-auto-flow:dense;gap:12px}
@@ -206,7 +206,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .menu__note{margin-top:26px;font-size:15px;font-style:italic;color:#2e6a55}
 
 /* хоккей */
-.hockey{background:var(--sazha)}
+.hockey{background:linear-gradient(rgba(5,22,17,.45),rgba(5,22,17,.45)),url(derevo-izumrud.jpg) 0 0/2400px 560px repeat}
 .hockey__grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hockey h2{color:var(--ohra-2)}
 .hockey__photo{margin:0;border-radius:2px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 0 0 1px rgba(217,162,78,.4),0 0 0 8px var(--sazha),0 0 0 10px var(--kinovar)}
@@ -230,7 +230,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .rv footer span{font-weight:400;font-style:italic;opacity:.65}
 
 /* контакты */
-.contacts{background:var(--brevno);background-image:radial-gradient(80% 80% at 10% 0%,rgba(217,162,78,.12),transparent 60%)}
+.contacts{background:radial-gradient(80% 80% at 10% 0%,rgba(217,162,78,.12),transparent 60%),linear-gradient(rgba(5,22,17,.38),rgba(5,22,17,.38)),url(derevo-izumrud.jpg) 0 0/2400px 560px repeat}
 .contacts h2{color:var(--ohra-2)}
 .contacts__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:stretch}
 .contacts__lead{margin-top:16px;color:#dcdcc6;font-style:italic}
@@ -244,7 +244,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .contacts__map iframe{width:100%;height:100%;min-height:440px;border:0;display:block}
 
 /* подвал */
-.foot{padding:0 0 48px;color:var(--muted);font-size:16px;background:var(--sazha)}
+.foot{padding:0 0 48px;color:var(--muted);font-size:16px;background:linear-gradient(rgba(5,22,17,.55),rgba(5,22,17,.55)),url(derevo-izumrud.jpg) 0 0/2400px 560px repeat}
 .foot::before{content:"";display:block;height:84px;margin-bottom:40px;background:var(--brevno) url(ornament-izumrud-tyomnyj.svg) center/auto 76px repeat-x}
 .foot__in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .foot__brand{font:400 24px/1 var(--display);color:var(--ohra-2)}
@@ -334,3 +334,9 @@ section{padding:clamp(64px,8vw,110px) 0}
 .matches__note a{color:var(--ohra)}
 .hero__corp{margin-top:14px;max-width:50ch;font-size:16px;color:var(--ohra);border-left:2px solid var(--kinovar);padding-left:12px;animation:rise .9s cubic-bezier(.2,.7,.2,1) .2s both}
 .menu dd.dd--ask::after{content:none}.menu dd.dd--ask{font-weight:400;font-style:italic;font-size:.9em}
+
+/* меню: ровные строки без точек */
+.menu dt::after{content:none}
+.menu dl div{justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(11,45,36,.14)}
+.menu dl div:last-child{border-bottom:0}
+.menu dd{padding-left:16px}
