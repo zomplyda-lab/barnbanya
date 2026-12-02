@@ -4,9 +4,9 @@
    Цвета: сажа, бревно, лён, киноварь, охра.
    Шрифты: Ruslan Display (заголовки, древнерусская вязь) + Old Standard TT (книжный текст). */
 :root{
-  --sazha:#1f1813;
-  --brevno:#2c2119;
-  --brevno-2:#3a2b1f;
+  --sazha:#2e1a10;
+  --brevno:#43271a;
+  --brevno-2:#553222;
   --len:#ece0c8;
   --len-2:#e2d3b6;
   --len-3:#d7c4a0;
@@ -16,7 +16,7 @@
   --ohra-2:#ebbd70;
   --ink:#2a1d14;
   --moloko:#f3e9d6;
-  --muted:#bba98e;
+  --muted:#cdb592;
   --display:"Ruslan Display", "Times New Roman", serif;
   --body:"Old Standard TT", Georgia, "Times New Roman", serif;
   --wrap:1200px;
@@ -47,8 +47,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 
 /* фактура сруба: горизонтальные брёвна */
 .logs{background-color:var(--brevno);background-image:
-  repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 62px,rgba(0,0,0,.28) 62px 64px,rgba(255,220,170,.035) 64px 66px,rgba(0,0,0,0) 66px 70px),
-  radial-gradient(120% 80% at 70% 10%,rgba(217,162,78,.13),transparent 60%)}
+  radial-gradient(120% 80% at 70% 10%,rgba(217,162,78,.13),transparent 60%),linear-gradient(rgba(30,16,9,.3),rgba(30,16,9,.3)),url(derevo-shokolad.jpg);background-size:auto,auto,2400px 560px}
 
 /* кнопки */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:4px;font:700 17px/1 var(--body);text-decoration:none;transition:background .2s,color .2s,border-color .2s,box-shadow .2s;border:2px solid transparent;cursor:pointer;letter-spacing:.01em}
@@ -60,7 +59,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .btn--dark:hover{background:var(--kinovar)}
 
 /* шапка */
-.top{position:sticky;top:0;z-index:50;background:rgba(31,24,19,.95);backdrop-filter:blur(8px);border-bottom:3px double rgba(217,162,78,.45)}
+.top{position:sticky;top:0;z-index:50;background:rgba(46,26,16,.96);backdrop-filter:blur(8px);border-bottom:3px double rgba(217,162,78,.45)}
 .top__in{display:flex;align-items:center;gap:32px;height:72px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ohra)}
 .logo__img{display:block;height:58px;width:auto}
@@ -82,8 +81,8 @@ section{padding:clamp(64px,8vw,110px) 0}
 .hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,96px);position:relative;overflow:hidden}
 .hero{background-color:#3a2317;background-image:
   radial-gradient(90% 90% at 80% 30%,rgba(217,162,78,.16),transparent 60%),
-  linear-gradient(90deg,rgba(20,11,6,.55),rgba(20,11,6,.15) 60%,rgba(20,11,6,.05)),
-  url(hero-derevo.jpg);background-size:auto,auto,2400px 560px;background-repeat:no-repeat,no-repeat,repeat}
+  linear-gradient(90deg,rgba(25,13,7,.55),rgba(25,13,7,.2) 60%,rgba(25,13,7,.08)),
+  url(derevo-shokolad.jpg);background-size:auto,auto,2400px 560px;background-repeat:no-repeat,no-repeat,repeat}
 .hero__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:center;position:relative}
 .hero__place{color:var(--ohra-2);font-style:italic;font-size:19px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
 .hero__place::before{content:"";width:34px;height:12px;flex:none;background:url(ornament-tyomnyj.svg) left center/auto 12px repeat-x}
@@ -125,14 +124,14 @@ section{padding:clamp(64px,8vw,110px) 0}
 .head p{opacity:.85;max-width:56ch}
 
 /* расписание: дощечки и рушнички */
-.schedule{background-color:var(--brevno);background-image:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 62px,rgba(0,0,0,.28) 62px 64px,rgba(255,220,170,.035) 64px 66px,rgba(0,0,0,0) 66px 70px)}
+.schedule{background:linear-gradient(rgba(30,16,9,.38),rgba(30,16,9,.38)),url(derevo-shokolad.jpg) 0 0/2400px 560px repeat}
 .schedule h2{color:var(--ohra-2)}
 .week{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
 .week__day{border-radius:3px;padding:20px 16px 18px;display:flex;flex-direction:column;gap:4px;min-height:180px;position:relative}
 .week__name{font:400 30px/1 var(--display)}
 .week__type{margin-top:auto;font-weight:700;font-size:17px;line-height:1.2}
 .week__time{font-size:15px;opacity:.8}
-.week__day.is-men{background:linear-gradient(180deg,#4a3727,#3a2b1f);color:var(--len);box-shadow:inset 0 0 0 1px rgba(217,162,78,.3),0 6px 0 -2px #1a130e}
+.week__day.is-men{background:linear-gradient(180deg,#6a3f27,#4e2d1c);color:var(--len);box-shadow:inset 0 0 0 1px rgba(217,162,78,.3),0 6px 0 -2px #1a130e}
 .week__day.is-men .week__name{color:var(--ohra-2)}
 .week__day.is-family{background:linear-gradient(160deg,#f3d48d 0%,#e2b25e 45%,#c08a36 100%);color:#2a1a0c;box-shadow:inset 0 0 0 1px rgba(255,240,200,.6),inset 0 0 0 4px rgba(122,80,26,.35),0 6px 0 -2px #1a130e}
 .week__day.is-family::before,.week__day.is-family::after{content:"";position:absolute;left:10px;right:10px;height:3px;background:repeating-linear-gradient(90deg,#7a4f1a 0 7px,transparent 7px 12px)}
@@ -174,7 +173,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .services__note{margin-top:26px;padding:18px 22px;background:var(--len-2);border-left:4px solid var(--kinovar);font-style:italic;font-size:17px}
 
 /* горница: галерея */
-.inside{background:var(--sazha)}
+.inside{background:linear-gradient(rgba(30,16,9,.42),rgba(30,16,9,.42)),url(derevo-shokolad.jpg) 0 0/2400px 560px repeat}
 .inside h2{color:var(--ohra-2)}
 .head--light p{color:#e2d4bc}
 .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;grid-auto-flow:dense;gap:12px}
@@ -207,7 +206,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .menu__note{margin-top:26px;font-size:15px;font-style:italic;color:#5d4a37}
 
 /* хоккей */
-.hockey{background:var(--sazha)}
+.hockey{background:linear-gradient(rgba(30,16,9,.42),rgba(30,16,9,.42)),url(derevo-shokolad.jpg) 0 0/2400px 560px repeat}
 .hockey__grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hockey h2{color:var(--ohra-2)}
 .hockey__photo{margin:0;border-radius:2px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 0 0 1px rgba(217,162,78,.4),0 0 0 8px var(--sazha),0 0 0 10px var(--kinovar)}
@@ -231,7 +230,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .rv footer span{font-weight:400;font-style:italic;opacity:.65}
 
 /* контакты */
-.contacts{background:var(--brevno);background-image:radial-gradient(80% 80% at 10% 0%,rgba(217,162,78,.12),transparent 60%)}
+.contacts{background:radial-gradient(80% 80% at 10% 0%,rgba(217,162,78,.14),transparent 60%),linear-gradient(rgba(30,16,9,.38),rgba(30,16,9,.38)),url(derevo-shokolad.jpg) 0 0/2400px 560px repeat}
 .contacts h2{color:var(--ohra-2)}
 .contacts__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:stretch}
 .contacts__lead{margin-top:16px;color:#e2d4bc;font-style:italic}
@@ -245,7 +244,7 @@ section{padding:clamp(64px,8vw,110px) 0}
 .contacts__map iframe{width:100%;height:100%;min-height:440px;border:0;display:block}
 
 /* подвал */
-.foot{padding:0 0 48px;color:var(--muted);font-size:16px;background:var(--sazha)}
+.foot{padding:0 0 48px;color:var(--muted);font-size:16px;background:linear-gradient(rgba(30,16,9,.55),rgba(30,16,9,.55)),url(derevo-shokolad.jpg) 0 0/2400px 560px repeat}
 .foot::before{content:"";display:block;height:84px;margin-bottom:40px;background:var(--brevno) url(ornament-tyomnyj.svg) center/auto 76px repeat-x}
 .foot__in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .foot__brand{font:400 24px/1 var(--display);color:var(--ohra-2)}
