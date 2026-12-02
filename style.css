@@ -80,9 +80,10 @@ section{padding:clamp(64px,8vw,110px) 0}
 
 /* первый экран — внутри сруба */
 .hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,96px);position:relative;overflow:hidden}
-.hero{background-color:var(--brevno);background-image:
-  repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 62px,rgba(0,0,0,.3) 62px 64px,rgba(255,220,170,.04) 64px 66px,rgba(0,0,0,0) 66px 70px),
-  radial-gradient(90% 90% at 80% 30%,rgba(217,162,78,.18),transparent 60%)}
+.hero{background-color:#3a2317;background-image:
+  radial-gradient(90% 90% at 80% 30%,rgba(217,162,78,.16),transparent 60%),
+  linear-gradient(90deg,rgba(20,11,6,.55),rgba(20,11,6,.15) 60%,rgba(20,11,6,.05)),
+  url(hero-derevo.jpg);background-size:auto,auto,2400px 560px;background-repeat:no-repeat,no-repeat,repeat}
 .hero__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:center;position:relative}
 .hero__place{color:var(--ohra-2);font-style:italic;font-size:19px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
 .hero__place::before{content:"";width:34px;height:12px;flex:none;background:url(ornament-tyomnyj.svg) left center/auto 12px repeat-x}
@@ -133,10 +134,10 @@ section{padding:clamp(64px,8vw,110px) 0}
 .week__time{font-size:15px;opacity:.8}
 .week__day.is-men{background:linear-gradient(180deg,#4a3727,#3a2b1f);color:var(--len);box-shadow:inset 0 0 0 1px rgba(217,162,78,.3),0 6px 0 -2px #1a130e}
 .week__day.is-men .week__name{color:var(--ohra-2)}
-.week__day.is-family{background:var(--len);color:var(--ink);box-shadow:0 6px 0 -2px #1a130e}
-.week__day.is-family::before,.week__day.is-family::after{content:"";position:absolute;left:10px;right:10px;height:3px;background:var(--stitch)}
+.week__day.is-family{background:linear-gradient(160deg,#f3d48d 0%,#e2b25e 45%,#c08a36 100%);color:#2a1a0c;box-shadow:inset 0 0 0 1px rgba(255,240,200,.6),inset 0 0 0 4px rgba(122,80,26,.35),0 6px 0 -2px #1a130e}
+.week__day.is-family::before,.week__day.is-family::after{content:"";position:absolute;left:10px;right:10px;height:3px;background:repeating-linear-gradient(90deg,#7a4f1a 0 7px,transparent 7px 12px)}
 .week__day.is-family::before{top:8px}.week__day.is-family::after{bottom:8px}
-.week__day.is-family .week__name{color:var(--kinovar)}
+.week__day.is-family .week__name{color:#5a3410}
 .week__day.is-off{border:2px dashed rgba(243,233,214,.25);color:rgba(243,233,214,.55)}
 .week__day.is-today{outline:3px solid var(--ohra);outline-offset:4px}
 .week__day .today-tag{position:absolute;top:16px;right:12px;font-size:13px;font-style:italic;font-weight:700;padding:2px 8px;border-radius:2px;background:var(--kinovar);color:var(--moloko)}
