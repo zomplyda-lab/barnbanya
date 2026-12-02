@@ -340,3 +340,15 @@ section{padding:clamp(64px,8vw,110px) 0}
 .menu dl div{justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(42,29,20,.14)}
 .menu dl div:last-child{border-bottom:0}
 .menu dd{padding-left:16px}
+
+/* банная иллюстрация под фото меню */
+.cafe__art{max-width:360px;margin:8px 0 0}
+.cafe__art svg{display:block;width:100%;height:auto}
+@media (max-width:860px){.cafe__art{display:none}}
+
+/* шапка в изумрудном стиле */
+.top{background:rgba(11,45,36,.96)}
+.nav a{color:#b9cdbf}
+.mnav a:not(.btn){border-bottom-color:rgba(238,241,226,.1)}
+/* мужские дни — изумрудные квадраты */
+.week__day.is-men{background:linear-gradient(180deg,#1b5241,#164a3b);box-shadow:inset 0 0 0 1px rgba(217,162,78,.3),0 6px 0 -2px #1a130e}

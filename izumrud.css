@@ -340,3 +340,8 @@ section{padding:clamp(64px,8vw,110px) 0}
 .menu dl div{justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(11,45,36,.14)}
 .menu dl div:last-child{border-bottom:0}
 .menu dd{padding-left:16px}
+
+/* банная иллюстрация под фото меню */
+.cafe__art{max-width:360px;margin:8px 0 0}
+.cafe__art svg{display:block;width:100%;height:auto}
+@media (max-width:860px){.cafe__art{display:none}}
