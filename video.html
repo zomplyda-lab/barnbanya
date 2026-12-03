@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>БарнБаня — розыгрыш подарочных карт</title>
+<meta name="theme-color" content="#0b2d24">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:#0b2d24;color:#dfe9d2;font-family:Georgia,"Times New Roman",serif;
+       display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px;gap:18px}
+  h1{margin:0;font-size:22px;font-weight:normal;text-align:center}
+  video{width:100%;max-width:400px;max-height:72vh;border-radius:12px;background:#000;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+  a{display:inline-block;padding:12px 22px;border-radius:8px;text-decoration:none;font-size:16px}
+  .dl{background:linear-gradient(180deg,#f3d48d,#e2b25e 55%,#c08a36);color:#2a1a08}
+  .site{border:1px solid rgba(223,233,210,.35);color:#dfe9d2}
+  a:focus-visible{outline:2px solid #3fcf95;outline-offset:3px}
+</style>
+</head>
+<body>
+  <h1>БарнБаня — розыгрыш подарочных карт</h1>
+  <video src="rozygrysh.mp4" controls playsinline preload="metadata"></video>
+  <div class="btns">
+    <a class="dl" href="rozygrysh.mp4" download="BarnBanya-rozygrysh.mp4">Скачать видео</a>
+    <a class="site" href="./">Сайт БарнБани</a>
+  </div>
+</body>
+</html>
