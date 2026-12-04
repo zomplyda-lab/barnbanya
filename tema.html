@@ -7,7 +7,7 @@
 <title>БарнБаня — общественная баня в Челябинске, Шершни</title>
 <meta name="description" content="БарнБаня — общественная баня в Челябинске на Шершнях, напротив Благодатово. Мягкий пар с травами, мужские и семейные дни, купель, своё кафе, большая парковка. Ключевая, 12Б. +7 (952) 500-58-88">
 <meta property="og:title" content="БарнБаня — баня в Челябинске на Шершнях">
-<meta property="og:description" content="Мягкий пар с травами, мужские и семейные дни, кафе, купель и хоккей на большом экране.">
+<meta property="og:description" content="Мягкий пар с травами, мужские и семейные дни, кафе и холодная купель.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="parnaya-1.jpg">
 <meta name="theme-color" content="#0b2d24" id="theme-meta">
@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Ruslan+Display&display=swap" rel="stylesheet">
-<link id="theme-css" rel="stylesheet" href="izumrud.css?v=6">
-<script>try{if(localStorage.getItem('bb-theme')==='shokolad'){document.getElementById('theme-css').href='style.css?v=16';document.documentElement.dataset.theme='shokolad'}}catch(e){}</script>
+<link id="theme-css" rel="stylesheet" href="izumrud.css?v=7">
+<script>try{if(localStorage.getItem('bb-theme')==='shokolad'){document.getElementById('theme-css').href='style.css?v=17';document.documentElement.dataset.theme='shokolad'}}catch(e){}</script>
 <style>
 .theme-sw{display:flex;flex:none;align-items:center;gap:9px;padding:6px 12px 6px 8px;border-radius:999px;background:rgba(255,255,255,.06);color:#f1ecdc;font:600 14px/1 "Old Standard TT",Georgia,serif;border:1px solid rgba(217,162,78,.55);cursor:pointer}
 .theme-sw:focus-visible{outline:2px solid #d9a24e;outline-offset:3px}
@@ -83,7 +83,7 @@ html:not([data-theme=shokolad]) .theme-sw__dot--iz,html[data-theme=shokolad] .th
     <div class="hero__text">
       <p class="hero__place">Челябинск, Шершни — напротив Благодатово</p>
       <h1 class="hero__title">Пар, который согревает душу</h1>
-      <p class="hero__lead">Общественная баня в отдельном доме: мягкое парение с&nbsp;травами, просторная парная, купель, своё меню и не больше 15–20 гостей за раз — без толкотни и суеты.</p>
+      <p class="hero__lead">Общественная баня в отдельном доме: мягкое парение с&nbsp;травами, просторная парная, купель, своё меню и всего 15–20+ гостей за раз — без толкотни и суеты.</p>
       <p class="hero__corp">Принимаем заявки на корпоративы — звоните, подберём день и время для вашей компании.</p>
       <div class="today" id="today" aria-live="polite">
         <span class="today__dot"></span>
@@ -114,9 +114,9 @@ html:not([data-theme=shokolad]) .theme-sw__dot--iz,html[data-theme=shokolad] .th
     <ul class="facts__list">
       <li><b>Отдельный дом</b><span>Свой вход, своя территория, крылечко, чтобы выйти подышать</span></li>
       <li><b>Большая парковка</b><span>Приехал, запарковался и забыл</span></li>
-      <li><b>15–20 гостей максимум</b><span>Простор, тишина и свой уголок</span></li>
+      <li><b>15–20+ гостей</b><span>Простор, тишина и свой уголок</span></li>
       <li><b>Холодная купель на улице</b><span>Из парной — прямо на свежий воздух, в ледяную воду, и снова на полок</span></li>
-      <li><b>Своё меню</b><span>Домашние пельмени, алтайский чай с мёдом, морс и пиво — без лишних движений</span></li>
+      <li class="facts__item--link"><a href="#cafe"><b>Своё меню</b><span>Домашняя кухня, алтайский чай с мёдом, морс и пиво — без лишних движений</span><i class="facts__more">Смотреть меню</i></a></li>
       <li><b>Недалеко от центра</b><span>Шершни, Ключевая, 12Б — не нужно ехать за тридевять земель</span></li>
     </ul>
   </div>
@@ -327,27 +327,6 @@ html:not([data-theme=shokolad]) .theme-sw__dot--iz,html[data-theme=shokolad] .th
 
 <div class="band band--dark" aria-hidden="true"></div>
 
-<!-- HOCKEY -->
-<section class="hockey" id="hockey">
-  <div class="wrap hockey__grid">
-    <figure class="hockey__photo">
-      <img src="hokkey.jpg" onerror="fb(this)" data-name="hokkey" alt="Большой телевизор с хоккейной трансляцией в зоне отдыха" loading="lazy">
-    </figure>
-    <div class="hockey__text">
-      <h2>Хоккей в бане. Болеем за «Трактор»</h2>
-      <p>«Трактор» выходит на лёд — ты на полок. На втором этаже, в зоне отдыха, большой чёткий телевизор: можно сначала как следует прогреться, а потом болеть с холодным пивом в хорошей компании. Или наоборот.</p>
-      <div class="matches" id="matches" hidden>
-        <p class="matches__title">Ближайшие матчи «Трактора»</p>
-        <ol class="matches__list" id="matches-list"></ol>
-        <p class="matches__note">Время начала и трансляции уточняйте у администратора. <a href="https://hctraktor.org/" target="_blank" rel="noopener">Весь календарь на сайте клуба</a></p>
-      </div>
-      <p>Место для своей компании на матч лучше забронировать заранее.</p>
-      <a class="btn btn--wood" href="tel:+79525005888">Забронировать на матч</a>
-    </div>
-  </div>
-</section>
-
-<div class="band band--light" aria-hidden="true"></div>
 
 <!-- REVIEWS -->
 <section class="reviews" id="reviews">
@@ -438,7 +417,7 @@ html:not([data-theme=shokolad]) .theme-sw__dot--iz,html[data-theme=shokolad] .th
   var css=document.getElementById('theme-css'),btn=document.getElementById('theme-sw'),lab=document.getElementById('theme-sw-label'),meta=document.getElementById('theme-meta');
   function apply(t){
     var sh=t==='shokolad';
-    css.href=sh?'style.css?v=16':'izumrud.css?v=6';
+    css.href=sh?'style.css?v=17':'izumrud.css?v=7';
     if(sh)document.documentElement.dataset.theme='shokolad';else delete document.documentElement.dataset.theme;
     lab.textContent=sh?'Изумрудная тема':'Шоколадная тема';
     if(meta)meta.content=sh?'#2e1a10':'#0b2d24';
